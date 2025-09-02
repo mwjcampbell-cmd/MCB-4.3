@@ -1,0 +1,45 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCB Firestore PWA</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/9.6.11/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.11/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.11/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Matty Campbell Building</h1>
+    <nav class="dropdown">
+      <button id="menu-toggle">☰ Menu</button>
+      <div id="menu-content" class="dropdown-content">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Job Sites</a>
+        <a href="notes.html">Notes</a>
+        <a href="photos.html">Photos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Welcome to the PWA</h2>
+    <button onclick="login()">Sign in with Google</button>
+    <button onclick="logout()">Logout</button>
+
+    <section id="job-form">
+      <h3>Add Job Site</h3>
+      <form id="jobSiteForm">
+        <input type="text" id="jobName" placeholder="Job name" required>
+        <button type="submit">Add Job</button>
+      </form>
+      <ul id="jobsList"></ul>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
